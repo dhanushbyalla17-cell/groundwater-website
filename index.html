@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Groundwater Pollution & Human Health</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background: #023e8a;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+footer {
+    background: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+button {
+    background: #0077b6;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #023e8a;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Groundwater Pollution & Human Health</h1>
+
+<p>Technology-Based Solutions | B.Tech CSE Project</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#health">Health Effects</a>
+<a href="#tech">Technology</a>
+<a href="#prevention">Prevention</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<h2>Home</h2>
+<p>Groundwater pollution is one of the most serious environmental problems affecting human health. 
+This website explains causes, effects, and technology-based solutions to control groundwater contamination.</p>
+
+<button onclick="showAlert()">Click for Awareness</button>
+<p style="text-align:center; font-size:18px; font-weight:bold;">
+🎬 Watch Awareness Video:
+<a href="https://www.instagram.com/reel/DWjuBAXE3YE/?igsh=MTh6dmVsMDBzYThqOQ==" target="_blank">
+Groundwater Pollution & Human Health
+</a>
+</p>
+</section>
+
+<section id="about">
+<h2>About Groundwater Pollution</h2>
+<p>Groundwater pollution occurs when harmful chemicals, industrial waste, pesticides, and sewage 
+enter underground water sources. Many people depend on groundwater for drinking and daily use, 
+so contamination directly impacts human health.</p>
+</section>
+
+<section id="health">
+<h2>Health Effects</h2>
+<ul>
+<li>Waterborne diseases</li>
+<li>Kidney damage</li>
+<li>Fluorosis</li>
+<li>Skin infections</li>
+<li>Cancer risk</li>
+<li>Gastrointestinal problems</li>
+</ul>
+</section>
+
+<section id="tech">
+<h2>Technology-Based Solutions</h2>
+<ul>
+<li>IoT Water Quality Monitoring</li>
+<li>AI-based Pollution Prediction</li>
+<li>GIS Mapping</li>
+<li>Cloud Data Storage</li>
+<li>Mobile Awareness Applications</li>
+</ul>
+</section>
+
+<section id="prevention">
+<h2>Prevention Tips</h2>
+<ul>
+<li>Proper waste disposal</li>
+<li>Reduce chemical fertilizers</li>
+<li>Rainwater harvesting</li>
+<li>Regular water testing</li>
+<li>Sewage treatment plants</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact / Feedback</h2>
+<p>Give your feedback to improve groundwater awareness.</p>
+
+<input type="text" placeholder="Your Name" style="padding:8px; width:200px;"><br><br>
+<textarea placeholder="Your Message" style="padding:8px; width:300px; height:100px;"></textarea><br><br>
+<button onclick="submitForm()">Submit</button>
+
+<p id="msg"></p>
+</section>
+
+<footer>
+<p>Created for B.Tech CSE Project | Groundwater Pollution Awareness</p>
+</footer>
+
+<script>
+function showAlert() {
+    alert("Save Water, Save Life! Prevent Groundwater Pollution.");
+}
+
+function submitForm() {
+    document.getElementById("msg").innerHTML = "Thank you for your feedback!";
+}
+</script>
+
+</body>
+</html>
